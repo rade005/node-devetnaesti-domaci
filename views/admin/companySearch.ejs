@@ -1,0 +1,7 @@
+<ul>
+    <% jobs.forEach(job => { %>
+        <li><%= job.title %>
+            <%= job.salary %>
+            <a href="/admin/jobs/delete/<%= job.id %>">Delete</a></li>
+    <% }) %>
+</ul>
